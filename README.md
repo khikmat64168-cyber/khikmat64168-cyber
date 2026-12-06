@@ -15,7 +15,7 @@
 <!-- <img align="right" src="assets/hero.png" alt="" width="300"> -->
 
 - 🏙️ &nbsp;Seongnam-si, South Korea — **Software, AI & Cybersecurity Developer**
-- 🎓 &nbsp;**M.S. in Cybersecurity**, Joongbu University (2025 – present)
+- 🎓 &nbsp;**M.S. in Cybersecurity**, Joongbu University
 - 🛠️ &nbsp;I build complete products: **data model, API, interface and deployment**
 - 🤖 &nbsp;AI that stays inside clear limits: **guarded LLM assistants, RAG, YOLO, pose analysis**
 - 🛡️ &nbsp;Security by design: **LAN threat detection, JWT + RBAC, server-side ownership checks**
